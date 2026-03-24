@@ -1,0 +1,9 @@
+/* Removido o estilo do #root que quebrava o layout de ponta a ponta */
+#root {
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
